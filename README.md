@@ -71,7 +71,7 @@ Some of the icons that are used as well as other images.
 | **Game info** | A: start / Back: menu                                    |
 | **Other**     | Select: pause/resume / Back: quit to menu                |
 | **Game over** | A: play again / Back: menu                               |
-| **Settings**  | Up/Down: pick / Left/Right: change / Back: save and exit |
+| **Settings**  | Up/Down: up or down / Left/Right: change value / Back: save and exit |
 
 ## BOM
 |Item                      |Qty|Supplier       |Cost/item|Total Cost|link                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
